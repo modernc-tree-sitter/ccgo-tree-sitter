@@ -954,7 +954,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-make",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-make",
       "currentValue": "main",
-      "currentDigest": "70613f3d812cbabbd7f38d104d60a409c4008b43",
+      "currentDigest": "b96175ccd8f5419a1b781db4551b19bce7540f5a",
       "datasource": "git-refs"
     },
     {
