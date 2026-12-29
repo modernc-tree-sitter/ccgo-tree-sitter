@@ -702,7 +702,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-chatito",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-chatito",
       "currentValue": "master",
-      "currentDigest": "c0ed82c665b732395073f635c74c300f09530a7f",
+      "currentDigest": "39cd55e87610010871db30e4bdad2cf312d858bd",
       "datasource": "git-refs"
     },
     {
