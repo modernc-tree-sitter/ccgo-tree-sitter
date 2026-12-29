@@ -963,7 +963,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-markdown",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
       "currentValue": "split_parser",
-      "currentDigest": "a0a00f817d02412bd92c54d316f164d827b57b5c",
+      "currentDigest": "a17750cc77a990ed1995a148dc1fc32acc6929eb",
       "datasource": "git-refs"
     },
     {
