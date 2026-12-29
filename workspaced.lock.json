@@ -1197,7 +1197,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-svelte",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-svelte",
       "currentValue": "master",
-      "currentDigest": "ae5199db47757f785e43a14b332118a5474de1a2",
+      "currentDigest": "15fc6d113b0ce365275981502b5b360aeb96eb9e",
       "datasource": "git-refs"
     },
     {
