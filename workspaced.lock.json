@@ -1287,7 +1287,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-wgsl-bevy",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy",
       "currentValue": "master",
-      "currentDigest": "d9306a798ede627001a8e5752f775858c8edd7e4",
+      "currentDigest": "8bd107581a1df765ba609504a8f5def81cc6d7b3",
       "datasource": "git-refs"
     },
     {
