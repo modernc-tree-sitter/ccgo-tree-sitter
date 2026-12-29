@@ -927,7 +927,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-luadoc",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-luadoc",
       "currentValue": "master",
-      "currentDigest": "873612aadd3f684dd4e631bdf42ea8990c57634e",
+      "currentDigest": "b84cf3d64fc406ae155ba421bbcaf507b1e6f059",
       "datasource": "git-refs"
     },
     {
