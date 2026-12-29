@@ -855,7 +855,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-hcl",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-hcl",
       "currentValue": "main",
-      "currentDigest": "64ad62785d442eb4d45df3a1764962dafd5bc98b",
+      "currentDigest": "9c8e6739c93bc061538b7b5d47bd962d1cf0ff4b",
       "datasource": "git-refs"
     },
     {
