@@ -900,7 +900,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-kdl",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-kdl",
       "currentValue": "master",
-      "currentDigest": "b37e3d58e5c5cf8d739b315d6114e02d42e66664",
+      "currentDigest": "d3943eaa8c4d200e1cd16b3b933f69f69f84bb82",
       "datasource": "git-refs"
     },
     {
