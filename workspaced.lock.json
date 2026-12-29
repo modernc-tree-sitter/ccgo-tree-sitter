@@ -873,7 +873,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-hyprlang",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-hyprlang",
       "currentValue": "master",
-      "currentDigest": "cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f",
+      "currentDigest": "e4f30407068eb1d1a077822668bb3f2add888124",
       "datasource": "git-refs"
     },
     {
