@@ -1152,7 +1152,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-slang",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-slang",
       "currentValue": "master",
-      "currentDigest": "1dbcc4abc7b3cdd663eb03d93031167d6ed19f56",
+      "currentDigest": "84ebbd1effededea93ecda076d261a11608090ad",
       "datasource": "git-refs"
     },
     {
