@@ -1224,7 +1224,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-test",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-test",
       "currentValue": "master",
-      "currentDigest": "76b419f178da018c29d3004fcbf14f755649eb58",
+      "currentDigest": "35a28203a4e1d9d89352f2822e2766150d890243",
       "datasource": "git-refs"
     },
     {
