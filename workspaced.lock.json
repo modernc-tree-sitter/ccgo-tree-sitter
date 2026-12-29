@@ -810,7 +810,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-gn",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-gn",
       "currentValue": "master",
-      "currentDigest": "bc06955bc1e3c9ff8e9b2b2a55b38b94da923c05",
+      "currentDigest": "e5eb1fcb6808c24cbbd5849330bc136febe00c08",
       "datasource": "git-refs"
     },
     {
