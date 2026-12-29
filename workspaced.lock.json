@@ -1170,7 +1170,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-squirrel",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-squirrel",
       "currentValue": "master",
-      "currentDigest": "072c969749e66f000dba35a33c387650e203e96e",
+      "currentDigest": "694541d9c55ccd4356094ed341fb1ad7cc0f474c",
       "datasource": "git-refs"
     },
     {
