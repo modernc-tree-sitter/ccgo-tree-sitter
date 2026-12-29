@@ -1269,7 +1269,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-vim",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-vim",
       "currentValue": "master",
-      "currentDigest": "039c8d0aa1deae00ddeb0374dd70bcc0ec56938d",
+      "currentDigest": "ba41904fb44cf53e4ca8bc0ea93715c55ad02b74",
       "datasource": "git-refs"
     },
     {
