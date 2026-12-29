@@ -765,7 +765,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-doxygen",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-doxygen",
       "currentValue": "master",
-      "currentDigest": "ccd998f378c3f9345ea4eeb223f56d7b84d16687",
+      "currentDigest": "2673dad31b78428e2f3e28fc0ce905792e9016af",
       "datasource": "git-refs"
     },
     {
