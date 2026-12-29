@@ -1035,7 +1035,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-poe-filter",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-poe-filter",
       "currentValue": "master",
-      "currentDigest": "205a7d576984feb38a9fc2d8cfe729617f9e0548",
+      "currentDigest": "35e76c088bff92eafcd7e07400a50a001ffc24b8",
       "datasource": "git-refs"
     },
     {
