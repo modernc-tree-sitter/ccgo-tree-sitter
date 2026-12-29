@@ -783,7 +783,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-func",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-func",
       "currentValue": "master",
-      "currentDigest": "f780ca55e65e7d7360d0229331763e16c452fc98",
+      "currentDigest": "ca78b0af32a4b68b0ec973b783deba3681005f40",
       "datasource": "git-refs"
     },
     {
