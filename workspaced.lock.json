@@ -864,7 +864,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-hlsl",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-hlsl",
       "currentValue": "master",
-      "currentDigest": "bab9111922d53d43668fabb61869bec51bbcb915",
+      "currentDigest": "5df514dff95c2af6ddafb75b7daafc524b4f4adc",
       "datasource": "git-refs"
     },
     {
