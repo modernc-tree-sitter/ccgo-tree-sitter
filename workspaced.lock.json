@@ -1206,7 +1206,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-tablegen",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-tablegen",
       "currentValue": "master",
-      "currentDigest": "b1170880c61355aaf38fc06f4af7d3c55abdabc4",
+      "currentDigest": "e8c5d3179dbbe63b6d00e1d32b7e4b2ac90284b6",
       "datasource": "git-refs"
     },
     {
