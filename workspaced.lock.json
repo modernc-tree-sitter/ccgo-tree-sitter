@@ -1008,7 +1008,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-odin",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-odin",
       "currentValue": "master",
-      "currentDigest": "d2ca8efb4487e156a60d5bd6db2598b872629403",
+      "currentDigest": "54fe83bd6a255604c020183ea0b3a1703878a23c",
       "datasource": "git-refs"
     },
     {
