@@ -1098,7 +1098,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-query",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-query",
       "currentValue": "master",
-      "currentDigest": "8e9e223812ff30854fbc912adbec696ba5f0e023",
+      "currentDigest": "c92c0dc9a685373e0e74cd81efc38dd19dd85199",
       "datasource": "git-refs"
     },
     {
