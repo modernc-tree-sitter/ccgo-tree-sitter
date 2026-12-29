@@ -1314,7 +1314,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-yaml",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-yaml",
       "currentValue": "master",
-      "currentDigest": "a1c4812a73ec5e089de8e441fdea3a921e8d5079",
+      "currentDigest": "aac6d687dae4391131dfb1cc5eb002c21bb34a44",
       "datasource": "git-refs"
     },
     {
