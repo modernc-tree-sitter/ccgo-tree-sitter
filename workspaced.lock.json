@@ -1521,7 +1521,7 @@
       "depName": "tree-sitter/tree-sitter-php",
       "packageName": "https://github.com/tree-sitter/tree-sitter-php",
       "currentValue": "master",
-      "currentDigest": "3fda2fb9577166c6399834917f9844f30370beea",
+      "currentDigest": "bf1cb9873a35563febf2ae7f0f8a974e8a675ed0",
       "datasource": "git-refs"
     },
     {
