@@ -1107,7 +1107,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-re2c",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-re2c",
       "currentValue": "master",
-      "currentDigest": "c18a3c2f4b6665e35b7e50d6048ea3cff770c572",
+      "currentDigest": "5a357788b31523ed8df002e6680d82dd9553b816",
       "datasource": "git-refs"
     },
     {
