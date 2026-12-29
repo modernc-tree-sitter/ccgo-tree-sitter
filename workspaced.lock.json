@@ -1062,7 +1062,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-properties",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-properties",
       "currentValue": "master",
-      "currentDigest": "6310671b24d4e04b803577b1c675d765cbd5773b",
+      "currentDigest": "55f3787e8fe70348dad2b3a87a1ca0156fa74153",
       "datasource": "git-refs"
     },
     {
