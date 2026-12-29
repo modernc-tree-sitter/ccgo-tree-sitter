@@ -1323,7 +1323,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-yuck",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-yuck",
       "currentValue": "main",
-      "currentDigest": "6c60112b3b3e739fb1ca4a8ea4bea2b6ffe11318",
+      "currentDigest": "ef16b258ed48d6d8d630568417726bd4d1cd3c28",
       "datasource": "git-refs"
     },
     {
