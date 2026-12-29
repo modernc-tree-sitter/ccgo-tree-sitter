@@ -684,7 +684,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-cairo",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-cairo",
       "currentValue": "master",
-      "currentDigest": "6238f609bea233040fe927858156dee5515a0745",
+      "currentDigest": "44353aae5424b6d2d9e4bd453c82ab9ef884ad9e",
       "datasource": "git-refs"
     },
     {
