@@ -1134,7 +1134,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-ron",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-ron",
       "currentValue": "master",
-      "currentDigest": "78938553b93075e638035f624973083451b29055",
+      "currentDigest": "552e5aa3808fb8b05ea05e8d74bc94b40c1ffaa7",
       "datasource": "git-refs"
     },
     {
