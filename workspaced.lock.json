@@ -882,7 +882,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-ispc",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-ispc",
       "currentValue": "master",
-      "currentDigest": "ba1bb38ac8ddfa6aa7571cbfe9b4d029f7f77447",
+      "currentDigest": "2beea753511cffdab5a8a35d308029a7fc1ed7f6",
       "datasource": "git-refs"
     },
     {
