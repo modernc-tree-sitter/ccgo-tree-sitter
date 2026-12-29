@@ -729,7 +729,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-csv",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-csv",
       "currentValue": "master",
-      "currentDigest": "f6bf6e35eb0b95fbadea4bb39cb9709507fcb181",
+      "currentDigest": "8a3fa76c436c7774b65318ab3471678637169398",
       "datasource": "git-refs"
     },
     {
