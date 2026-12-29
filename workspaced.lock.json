@@ -1242,7 +1242,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-udev",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-udev",
       "currentValue": "master",
-      "currentDigest": "2fcb563a4d56a6b8e8c129252325fc6335e4acbf",
+      "currentDigest": "f09eda10b15d55620497d788c039a5828c7fd4aa",
       "datasource": "git-refs"
     },
     {
