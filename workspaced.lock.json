@@ -666,7 +666,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-bicep",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-bicep",
       "currentValue": "master",
-      "currentDigest": "bff59884307c0ab009bd5e81afd9324b46a6c0f9",
+      "currentDigest": "77ee75bdaee080f3622251ca172aba223aeab8bd",
       "datasource": "git-refs"
     },
     {
