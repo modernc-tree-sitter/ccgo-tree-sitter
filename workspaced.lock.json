@@ -1332,7 +1332,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-zig",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-zig",
       "currentValue": "master",
-      "currentDigest": "6479aa13f32f701c383083d8b28360ebd682fb7d",
+      "currentDigest": "1cd0cd79b3a55404850df13f1f21ef7b304da95f",
       "datasource": "git-refs"
     },
     {
