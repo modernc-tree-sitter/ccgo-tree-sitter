@@ -846,7 +846,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-hare",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-hare",
       "currentValue": "master",
-      "currentDigest": "eed7ddf6a66b596906aa8ca3d40521b8278adc6f",
+      "currentDigest": "7425b8cfc2fa6eb97be955e4e1303a46b1ea21da",
       "datasource": "git-refs"
     },
     {
