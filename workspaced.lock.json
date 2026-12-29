@@ -837,7 +837,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-gstlaunch",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-gstlaunch",
       "currentValue": "master",
-      "currentDigest": "549aef253fd38a53995cda1bf55c501174372bf7",
+      "currentDigest": "801457a55a776ff95b0a0ec9cb51b6727351e779",
       "datasource": "git-refs"
     },
     {
