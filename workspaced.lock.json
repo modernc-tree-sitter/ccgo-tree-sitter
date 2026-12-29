@@ -1512,7 +1512,7 @@
       "depName": "tree-sitter/tree-sitter-ocaml",
       "packageName": "https://github.com/tree-sitter/tree-sitter-ocaml",
       "currentValue": "master",
-      "currentDigest": "527d62ef0f24ce0d97fbedf004921d75d0a7e086",
+      "currentDigest": "a1e3f86955c513cf6237c2d21c944414e9497bf2",
       "datasource": "git-refs"
     },
     {
