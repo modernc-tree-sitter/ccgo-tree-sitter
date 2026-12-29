@@ -774,7 +774,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-firrtl",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-firrtl",
       "currentValue": "master",
-      "currentDigest": "8503d3a0fe0f9e427863cb0055699ff2d29ae5f5",
+      "currentDigest": "ca41b40915c69079c36242eaa45849201c53e89e",
       "datasource": "git-refs"
     },
     {
