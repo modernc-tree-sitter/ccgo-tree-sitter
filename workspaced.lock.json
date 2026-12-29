@@ -1125,7 +1125,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-requirements",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-requirements",
       "currentValue": "master",
-      "currentDigest": "2c3bb291f497258ba417d052faa14a2dfee6d401",
+      "currentDigest": "2c50b6ee389b718b20571481c368921da85bc7e3",
       "datasource": "git-refs"
     },
     {
