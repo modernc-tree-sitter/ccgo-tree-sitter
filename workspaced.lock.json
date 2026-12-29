@@ -1116,7 +1116,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-readline",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-readline",
       "currentValue": "master",
-      "currentDigest": "6b744c527aebd12e46a5ecb3aebdb8d621a8e83e",
+      "currentDigest": "baea3ae0fd0cc2b48aea59c80208e0c3b72b806c",
       "datasource": "git-refs"
     },
     {
