@@ -909,7 +909,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-linkerscript",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-linkerscript",
       "currentValue": "master",
-      "currentDigest": "f99011a3554213b654985a4b0a65b3b032ec4621",
+      "currentDigest": "827f02d40fb2da27815d68bb6b9687aff543e6b5",
       "datasource": "git-refs"
     },
     {
