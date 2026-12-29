@@ -693,7 +693,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-capnp",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-capnp",
       "currentValue": "master",
-      "currentDigest": "7b0883c03e5edd34ef7bcf703194204299d7099f",
+      "currentDigest": "a9236e530b502cdc417a98d21fe15760647ff57a",
       "datasource": "git-refs"
     },
     {
