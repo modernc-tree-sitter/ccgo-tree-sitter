@@ -1278,7 +1278,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-vue",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-vue",
       "currentValue": "main",
-      "currentDigest": "ce8011a414fdf8091f4e4071752efc376f4afb08",
+      "currentDigest": "8b28a02df3165b67723067d744b0c8987a6335ea",
       "datasource": "git-refs"
     },
     {
