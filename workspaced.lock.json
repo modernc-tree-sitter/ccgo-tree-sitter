@@ -936,7 +936,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-luap",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-luap",
       "currentValue": "master",
-      "currentDigest": "c134aaec6acf4fa95fe4aa0dc9aba3eacdbbe55a",
+      "currentDigest": "ccdc36e82e9fc2dc483320f4111f53f7162755f6",
       "datasource": "git-refs"
     },
     {
